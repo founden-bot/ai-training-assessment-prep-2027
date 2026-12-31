@@ -34,6 +34,10 @@ Pick your specialty to try one graded written task (with a point-by-point answer
 | **Fleet AI** | Domain reasoning, fact-checking, and evidence explanation | [Practice Fleet AI](https://aitraining.jobs/practice/fleet-ai?src=gh-practice&utm_source=github&utm_medium=prep-repo&utm_campaign=specialist-practice-2027&utm_content=fleet-ai) |
 | **Anyone AI** | Bug fixing, reference implementation, unit tests, and verifiable hard problems | [Practice Anyone AI](https://aitraining.jobs/practice/anyone-ai?src=gh-practice&utm_source=github&utm_medium=prep-repo&utm_campaign=specialist-practice-2027&utm_content=anyone-ai) |
 
+## Compare Actively Hiring Platforms by Field (2027 Shortlist)
+
+See the live [2027 Specialist Platform Shortlist](https://aitraining.jobs/best-ai-training-platforms?src=gh-practice&utm_source=github&utm_medium=prep-repo&utm_campaign=q1-2027-shortlist) comparing open roles, hourly pay bands, screening formats, and payout schedules across coding, medicine, law, finance, STEM PhDs, and languages (AfterQuery, Turing, Terac, Fleet AI, Anyone AI, Braintrust, and more).
+
 ## Checklists in This Repository
 
 - [Code Review & Software Engineering Screens](checklists/code-review-and-swe.md)
