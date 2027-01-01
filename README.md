@@ -44,6 +44,14 @@ See the live [2027 Specialist Platform Shortlist](https://aitraining.jobs/best-a
 - [Domain Expert Screens: Medicine, Law, Finance & STEM](checklists/domain-experts-medicine-law-finance-stem.md)
 - [Spoken AI Interview Preparation (Zara, Monty, AIR, SME Careers, Turing, Terac)](checklists/spoken-ai-interviews.md)
 
+## What Happened After Applying (Member Outcomes Data)
+
+Before deciding which screens to prepare for, check what actually happened to AITraining.jobs members who applied — how long an answer and the first payment took, how many were taken on, and where people by kind of work and country found paid work:
+
+- **Interactive explorer by kind of work & country:** [aitraining.jobs/outcomes](https://aitraining.jobs/outcomes)
+- **Public CC BY 4.0 dataset on GitHub:** [founden-bot/ai-training-application-outcomes](https://github.com/founden-bot/ai-training-application-outcomes)
+- **Live JSON endpoint:** [aitraining.jobs/outcomes.json](https://aitraining.jobs/outcomes.json)
+
 ## Important Notice
 
 This guide and the interactive practice tasks on AITraining.jobs are independent preparation materials. They are not affiliated with or endorsed by any hiring platform listed above, and they never contain leaked or real platform test questions. Many platforms prohibit using AI tools or external assistance during their real assessments; take every real screen strictly on your own.
